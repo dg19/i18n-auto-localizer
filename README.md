@@ -9,6 +9,10 @@
 
 Works with **react-i18next**, **vue-i18n**, **next-intl**, and raw **i18next** — translating via any model available on [OpenRouter](https://openrouter.ai) (Claude, GPT, Gemini, Llama, and more, your choice).
 
+> **Prefer to let your AI agent do it?** This tool is also available as a ready-made agent skill on Agensi — your agent scans your code, fills only missing/outdated keys, and never overwrites hand-written translations. No extra API key needed in agent mode.
+>
+> 👉 [Translate Missing i18n Keys From Your Code on Agensi](https://agensi.io/skills/translate-missing-i18n-keys-from-your-code) ($5 one-time)
+
 ---
 
 ## Table of contents

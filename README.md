@@ -11,7 +11,7 @@ Works with **react-i18next**, **vue-i18n**, **next-intl**, and raw **i18next** �
 
 > **Prefer to let your AI agent do it?** This tool is also available as a ready-made agent skill on Agensi — your agent scans your code, fills only missing/outdated keys, and never overwrites hand-written translations. No extra API key needed in agent mode.
 >
-> 👉 [Translate Missing i18n Keys From Your Code on Agensi](https://agensi.io/skills/translate-missing-i18n-keys-from-your-code) ($5 one-time)
+> 👉 [Translate Missing i18n Keys From Your Code on Agensi](https://agensi.io/skills/translate-missing-i18n-keys-from-your-code) ($5 one-time) — or get it with its companion [Extract Hardcoded Strings Into i18n Keys](https://agensi.io/skills/extract-hardcoded-strings-into-i18n-keys) in the bundle on [my Agensi profile](https://agensi.io/creators/dg19) ($8 for both)
 
 ---
 
